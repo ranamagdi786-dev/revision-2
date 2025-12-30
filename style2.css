@@ -1,0 +1,75 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background-image: url(images2/hero-bg.png);
+}
+
+.hero-content {
+  max-width: 45%;
+  color: #fff;
+}
+
+.hero-img img {
+  width: 100%;
+  max-width: 450px;
+}
+.admission {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 60px;
+}
+.contact {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.contact-form {
+  width: 400px;
+}
+
+.contact-form h2 {
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 80px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-bottom-color: #3cb878;
+}
+
+.contact-form button {
+  width: 120px;
+  background-color: #3cb878;
+  color: #fff;
+  border: none;
+}
+.error {
+  color: red;
+  font-size: 12px;
+}
